@@ -1043,24 +1043,26 @@ document.addEventListener("DOMContentLoaded", function() {
         );
     }
 
-    certificateModal.addEventListener(
-        "click",
-        function(event) {
-            if (event.target === certificateModal) {
-                closeCertificateModal();
+    if (certificateModal) {
+        certificateModal.addEventListener(
+            "click",
+            function(event) {
+                if (event.target === certificateModal) {
+                    closeCertificateModal();
+                }
             }
-        }
-    );
+        );
 
-    document.addEventListener(
-        "keydown",
-        function(event) {
-            if (
-                event.key === "Escape" &&
-                certificateModal.classList.contains("active")
-            ) {
-                closeCertificateModal();
+        document.addEventListener(
+            "keydown",
+            function(event) {
+                if (
+                    event.key === "Escape" &&
+                    certificateModal.classList.contains("active")
+                ) {
+                    closeCertificateModal();
+                }
             }
-        }
-    );
+        );
+    }
 });
