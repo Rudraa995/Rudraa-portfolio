@@ -1,8 +1,6 @@
 # Rudraa Khadela — Portfolio
 
-A modern, animated portfolio for **Rudraa Khadela — ML • AI • Developer**, rebuilt from the original static site with Next.js (App Router), TypeScript, Tailwind CSS and React Bits.
-
-The original HTML/CSS/JS version is preserved in [`legacy/`](./legacy) for reference and is not part of the build.
+A modern, animated portfolio for **Rudraa Khadela — ML • AI • Developer**, built with Next.js (App Router), TypeScript, Tailwind CSS and React Bits.
 
 The current design is intentionally monochrome: black background, white text, grayscale surfaces and grayscale imagery, with a simple portrait (no 3D, orbit or floating-badge animations).
 
@@ -130,7 +128,6 @@ data/                     Editable content
 hooks/                    useActiveSection (scroll spy)
 lib/contact-schema.ts     Shared zod schema
 public/                   Images, resume, OG image, icons
-legacy/                   Original static site (reference only)
 ```
 
 ## React Bits components used
